@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>Workly — Project Management</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="toast-region" aria-live="polite"></div>
+  <main id="app">
+    <section class="auth-shell">
+      <div class="auth-visual">
+        <div class="brand"><span class="brand-icon">W</span><span>workly</span></div>
+        <div class="visual-copy">
+          <span class="eyebrow">YOUR TEAM, IN SYNC</span>
+          <h1>Good work<br><em>moves together.</em></h1>
+          <p>Bring projects, people, and progress into one clear workspace.</p>
+          <div class="visual-stats">
+            <div><strong>01</strong><span>Plan together</span></div>
+            <div><strong>02</strong><span>Build momentum</span></div>
+            <div><strong>03</strong><span>Ship great work</span></div>
+          </div>
+        </div>
+        <div class="visual-orb orb-one"></div><div class="visual-orb orb-two"></div>
+        <p class="visual-foot">A calmer way to manage the work that matters.</p>
+      </div>
+      <div class="auth-panel">
+        <div class="auth-mobile-brand brand"><span class="brand-icon">W</span><span>workly</span></div>
+        <div class="auth-card">
+          <span class="eyebrow" id="auth-eyebrow">GET STARTED</span>
+          <h2 id="auth-title">Create your account</h2>
+          <p class="muted" id="auth-subtitle">Start organizing your work in one place.</p>
+          <div class="auth-tabs" role="tablist">
+            <button class="auth-tab active" id="signup-tab" type="button">Create account</button>
+            <button class="auth-tab" id="signin-tab" type="button">Sign in</button>
+          </div>
+          <form id="auth-form">
+            <label class="field" id="name-field"><span>Full name</span><input id="fullName" name="fullName" autocomplete="name" placeholder="e.g. Aryan Priyadarshi"><small id="name-error"></small></label>
+            <label class="field"><span>Email address</span><input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required><small id="email-error"></small></label>
+            <label class="field"><span>Password</span><input id="password" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" required><small id="password-error"></small></label>
+            <button class="btn btn-primary btn-wide" id="auth-submit" type="submit"><span id="auth-submit-label">Create account</span><span aria-hidden="true">↗</span></button>
+            <p class="form-message" id="auth-message"></p>
+          </form>
+          <button class="text-button forgot-link" id="forgot-open" type="button">Forgot your password?</button>
+          <p class="auth-legal">By continuing, you agree to use this workspace responsibly.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="modal" class="modal">
+    <form method="dialog" class="modal-head"><div><span class="eyebrow" id="modal-eyebrow">WORKSPACE</span><h2 id="modal-title">Create project</h2></div><button class="icon-button" value="cancel" aria-label="Close">✕</button></form>
+    <div id="modal-content" class="modal-content"></div>
+  </dialog>
+  <script src="./script.js"></script>
+</body>
+</html>
